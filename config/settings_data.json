@@ -448,6 +448,8 @@
     }
   },
   "platform_customizations": {
-    "custom_css": []
+    "custom_css": [
+      "html {overflow-x: clip;}"
+    ]
   }
 }
