@@ -449,7 +449,7 @@
   },
   "platform_customizations": {
     "custom_css": [
-      "html {overflow-x: clip;}"
+      "@media screen and (max-width: 749px) {.header__icons .hira-region {display: none; }}"
     ]
   }
 }
