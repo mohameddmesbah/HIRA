@@ -49,23 +49,11 @@
           "settings": {
             "text": "<p>Every HIRA piece is one of a kind, thoughtfully handmade and never reproduced. We believe each creation finds the person it was meant for.</p><p>We use AI as a creative tool to explore ideas and tell our story, while every physical piece is crafted and embellished by hand.</p>"
           }
-        },
-        "button_Cy88n3": {
-          "type": "button",
-          "settings": {
-            "button_label": "Button label",
-            "button_link": "",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
         }
       },
       "block_order": [
         "heading_7MVKB9",
-        "text_mVk6WX",
-        "button_Cy88n3"
+        "text_mVk6WX"
       ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
@@ -140,7 +128,7 @@
         "eyebrow": "The story",
         "heading": "Every stitch\nholds a memory.",
         "accent_last_line": false,
-        "text": "<p>HIRA began with a ball of yarn and an old technique: hands looping, hooking and knitting fibre into form. Today each mask is still made the slow way, one piece at a time, as a bridge between ancestral craft and the way we dress now.</p>",
+        "text": "<p>Experience HIRA, a world of one-of-one creations for you and the spaces you call home. Rooted in handcraft and inspired by imagination, our vision reaches beyond a single category, from wearable pieces to distinctive objects for everyday living. AI helps us explore new possibilities; our hands bring each creation to life. Every piece is made once, never repeated, and destined to find its person.</p>",
         "alternate": true,
         "color_scheme": "scheme-1",
         "padding_top": 128,
