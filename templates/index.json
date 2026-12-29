@@ -34,6 +34,49 @@
         "color_scheme": "scheme-1"
       }
     },
+    "rich_text_KR3iD4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_7MVKB9": {
+          "type": "heading",
+          "settings": {
+            "heading": "One Piece. One Owner. Never Repeated.",
+            "heading_size": "h1"
+          }
+        },
+        "text_mVk6WX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Every HIRA piece is one of a kind, thoughtfully handmade and never reproduced. We believe each creation finds the person it was meant for.</p><p>We use AI as a creative tool to explore ideas and tell our story, while every physical piece is crafted and embellished by hand.</p>"
+          }
+        },
+        "button_Cy88n3": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_7MVKB9",
+        "text_mVk6WX",
+        "button_Cy88n3"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "story": {
       "type": "hira-story",
       "blocks": {
@@ -96,7 +139,7 @@
       "settings": {
         "eyebrow": "The story",
         "heading": "Every stitch\nholds a memory.",
-        "accent_last_line": true,
+        "accent_last_line": false,
         "text": "<p>HIRA began with a ball of yarn and an old technique: hands looping, hooking and knitting fibre into form. Today each mask is still made the slow way, one piece at a time, as a bridge between ancestral craft and the way we dress now.</p>",
         "alternate": true,
         "color_scheme": "scheme-1",
@@ -290,6 +333,7 @@
   },
   "order": [
     "hero",
+    "rich_text_KR3iD4",
     "story",
     "collection",
     "custom",
