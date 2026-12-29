@@ -448,8 +448,6 @@
     }
   },
   "platform_customizations": {
-    "custom_css": [
-      "body.home main,body.template-index main,[data-page=\"home\"] main {overflow-x: clip;}"
-    ]
+    "custom_css": []
   }
 }
