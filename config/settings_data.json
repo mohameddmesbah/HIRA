@@ -448,6 +448,8 @@
     }
   },
   "platform_customizations": {
-    "custom_css": []
+    "custom_css": [
+      "@media screen and (max-width: 749px) {.header__icons .hira-region {padding-left: 4px; padding-right: 16px; margin-right: 0; background-position: right 4px center; min-height: 44px; } .header__icons .hira-region__face {gap: 3px; }}"
+    ]
   }
 }
