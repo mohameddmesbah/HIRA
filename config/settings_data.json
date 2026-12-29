@@ -448,8 +448,6 @@
     }
   },
   "platform_customizations": {
-    "custom_css": [
-      "@media screen and (max-width: 749px) {.header__icons .hira-region {display: none; }}"
-    ]
+    "custom_css": []
   }
 }
